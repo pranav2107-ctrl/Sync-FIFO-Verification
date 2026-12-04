@@ -1,5 +1,5 @@
 // Parameterized Synchronous FIFO
-// Author: Bapanapalle Pranav (24BVD0210)
+// Author: Bapanapalle Pranav 
 module sync_fifo #(
     parameter DATA_WIDTH = 8,
     parameter DEPTH      = 4
