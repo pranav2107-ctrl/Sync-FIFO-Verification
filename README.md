@@ -2,11 +2,7 @@
 
 A synchronous FIFO written in Verilog, verified with a self-checking SystemVerilog testbench (golden reference model, assertions, functional coverage) and an automated PERL regression script that drives ModelSim/Questa.
 
-> Course project: BEVD205L, Scripting Languages & Verification, School of Electronics Engineering, Vellore Institute of Technology.
-> Guide: Dr. Jyotishman Saikia
-
-**Author:** Bapanapalle Pranav (24BVD0210)
-**My contribution:** RTL design (Verilog) and directed testing.
+**Author:** Bapanapalle Pranav 
 
 ---
 
